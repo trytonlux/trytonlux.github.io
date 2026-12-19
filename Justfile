@@ -1,6 +1,5 @@
 serve:
-    hugo serve \
-    --baseURL https://hugo.caffeine-pc.local \
-    --appendPort=false \
-    --liveReloadPort=443 \
-    --buildDrafts
+  zola serve \
+  --base-url https://www.caffeine-pc.local \
+  --no-port-append \
+  --drafts

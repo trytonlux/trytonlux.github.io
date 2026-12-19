@@ -1,0 +1,5 @@
+base_url = "https://www.trytonlux.ca"
+
+[markdown]
+[markdown.highlighting]
+theme = "catppuccin-mocha"
