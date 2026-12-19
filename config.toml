@@ -1,5 +1,0 @@
-baseURL = "https://www.trytonlux.ca/"
-title = "Home"
-
-[markup.highlight]
-style = "catppuccin-mocha"
